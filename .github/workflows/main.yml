@@ -125,6 +125,7 @@ jobs:
 
   deploy:
     name: Local Deploy
+    if: ${{ vars.ENABLE_REMOTE_DEPLOY == 'true' }}
     runs-on: ubuntu-latest
     needs: [build, test, sast]
 
