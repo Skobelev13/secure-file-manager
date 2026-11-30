@@ -1,0 +1,18 @@
+# Secrets
+.secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# User data
+/storage/
+*.log
+
+# Build artifacts
+/dist/
+/bin/
+*.out
+*.test

@@ -1,0 +1,8 @@
+.git
+.github
+.DS_Store
+storage/
+dist/
+test-results/
+.env
+.secrets
